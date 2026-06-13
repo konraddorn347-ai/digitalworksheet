@@ -1,0 +1,20 @@
+{
+  "name": "digital-worksheets",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "deploy": "pnpm build && wrangler pages deploy ./dist --project-name digital-worksheets"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^7.1.7",
+    "wrangler": "^4.100.0"
+  },
+  "dependencies": {
+    "katex": "^0.17.0"
+  }
+}
